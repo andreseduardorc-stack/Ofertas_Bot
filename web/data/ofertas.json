@@ -1,7 +1,27 @@
 {
-  "actualizado_el": "2026-11-29T15:38:05.703771",
+  "actualizado_el": "2026-11-29T22:43:04.943127",
   "total_ofertas": 300,
   "ofertas": [
+    {
+      "id": 1315,
+      "tienda": "travel-tienda",
+      "titulo": "Alisador Siegen SG-4800",
+      "url": "https://tienda.travel.cl/alisadores-y-onduladores/alisador-siegen-sg-4800/SKU52312",
+      "imagen_url": "",
+      "categoria": "Belleza y Cuidado Personal",
+      "precio_internet": 99990,
+      "precio_normal": 99990,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": null,
+      "descuento_pct": 0,
+      "ahorro_pesos": 0,
+      "disponible": true,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2026-11-29 22:42:39",
+      "ultima_revision": "2026-11-29 22:40:08"
+    },
     {
       "id": 741,
       "tienda": "wei",
@@ -20,7 +40,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-29 15:37:25",
-      "ultima_revision": "2026-11-29 15:33:39"
+      "ultima_revision": "2026-11-29 22:38:50"
     },
     {
       "id": 1088,
@@ -40,7 +60,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-29 05:58:36",
-      "ultima_revision": "2026-11-29 05:56:07"
+      "ultima_revision": "2026-11-29 22:39:33"
     },
     {
       "id": 1246,
@@ -60,7 +80,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-29 05:58:06",
-      "ultima_revision": "2026-11-29 15:34:50"
+      "ultima_revision": "2026-11-29 22:39:58"
     },
     {
       "id": 1231,
@@ -80,7 +100,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-29 05:57:28",
-      "ultima_revision": "2026-11-29 15:34:47"
+      "ultima_revision": "2026-11-29 22:39:53"
     },
     {
       "id": 1222,
@@ -100,7 +120,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-29 05:57:13",
-      "ultima_revision": "2026-11-29 15:34:47"
+      "ultima_revision": "2026-11-29 22:39:53"
     },
     {
       "id": 4263,
@@ -120,7 +140,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-29 05:56:52",
-      "ultima_revision": "2026-11-29 15:34:02"
+      "ultima_revision": "2026-11-29 22:39:11"
     },
     {
       "id": 4876,
@@ -140,7 +160,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-29 05:56:43",
-      "ultima_revision": "2026-11-29 15:34:21"
+      "ultima_revision": "2026-11-29 22:39:24"
     },
     {
       "id": 4610,
@@ -5981,32 +6001,12 @@
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-28 23:59:25",
       "ultima_revision": "2026-11-28 23:59:24"
-    },
-    {
-      "id": 3077,
-      "tienda": "paris",
-      "titulo": "Xiaomi Redmi Note 15 Pro 8gb Ram 256gb Rom 4G 200mpx",
-      "url": "https://www.paris.cl/xiaomi-redmi-note-15-pro-8gb-ram-256gb-rom-4g-200mpx-MK78R04DP9.html",
-      "imagen_url": "https://cl-cenco-pim-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/792x1068/prd-cl/product-medias/19897423-3d6a-428c-a27d-fe1029c80b3d/MK78R04DP9/MK78R04DP9-1/1794316698970-MK78R04DP9-1-1.jpg",
-      "categoria": "Telefonía y Wearables",
-      "precio_internet": 399990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-11-28 23:59:24",
-      "ultima_revision": "2026-11-28 23:59:24"
     }
   ],
   "estadisticas": {
     "total_productos": 4879,
     "tiendas": 62,
-    "alertas_enviadas": 8563,
+    "alertas_enviadas": 8564,
     "descuento_maximo": 33
   }
 }
