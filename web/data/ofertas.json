@@ -1,7 +1,27 @@
 {
-  "actualizado_el": "2026-11-29T05:59:13.809108",
+  "actualizado_el": "2026-11-29T15:38:05.703771",
   "total_ofertas": 300,
   "ofertas": [
+    {
+      "id": 741,
+      "tienda": "wei",
+      "titulo": "LOGITECH Altavoces G560 Lightsync Para Juegos En Pc (980-001310)",
+      "url": "https://www.wei.cl/producto/altavoces-g560-lightsync-para-juegos-en-pc-980-001310-5d0a4ff0cb",
+      "imagen_url": "",
+      "categoria": "Otros",
+      "precio_internet": 351791,
+      "precio_normal": 382382,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": 382382,
+      "descuento_pct": 8,
+      "ahorro_pesos": 30591,
+      "disponible": true,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2026-11-29 15:37:25",
+      "ultima_revision": "2026-11-29 15:33:39"
+    },
     {
       "id": 1088,
       "tienda": "sodimac",
@@ -40,7 +60,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-29 05:58:06",
-      "ultima_revision": "2026-11-29 05:56:28"
+      "ultima_revision": "2026-11-29 15:34:50"
     },
     {
       "id": 1231,
@@ -60,7 +80,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-29 05:57:28",
-      "ultima_revision": "2026-11-29 05:56:26"
+      "ultima_revision": "2026-11-29 15:34:47"
     },
     {
       "id": 1222,
@@ -80,7 +100,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-29 05:57:13",
-      "ultima_revision": "2026-11-29 05:56:26"
+      "ultima_revision": "2026-11-29 15:34:47"
     },
     {
       "id": 4263,
@@ -100,7 +120,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-29 05:56:52",
-      "ultima_revision": "2026-11-29 05:55:43"
+      "ultima_revision": "2026-11-29 15:34:02"
     },
     {
       "id": 4876,
@@ -120,7 +140,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-29 05:56:43",
-      "ultima_revision": "2026-11-29 05:56:00"
+      "ultima_revision": "2026-11-29 15:34:21"
     },
     {
       "id": 4610,
@@ -5981,32 +6001,12 @@
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-28 23:59:24",
       "ultima_revision": "2026-11-28 23:59:24"
-    },
-    {
-      "id": 3087,
-      "tienda": "paris",
-      "titulo": "Smartphone Galaxy A57 5G 128GB 6.7'' Awesome Gray Liberado",
-      "url": "https://www.paris.cl/smartphone-galaxy-a57-5g-128gb-67-awesome-gray-liberado-424619999.html",
-      "imagen_url": "https://cl-dam-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/792x1068/cl/paris/424619999/variant/69bc1c7b9fc653a3074e0508/images/a58cb8d6-2d06-4155-9c7f-9437c2a7e667/424619999-0000-001.jpg",
-      "categoria": "Telefonía y Wearables",
-      "precio_internet": 599990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-11-28 23:59:24",
-      "ultima_revision": "2026-11-28 23:59:24"
     }
   ],
   "estadisticas": {
-    "total_productos": 4878,
+    "total_productos": 4879,
     "tiendas": 62,
-    "alertas_enviadas": 8562,
+    "alertas_enviadas": 8563,
     "descuento_maximo": 33
   }
 }
