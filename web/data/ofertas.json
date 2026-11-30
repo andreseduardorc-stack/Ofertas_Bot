@@ -1,7 +1,47 @@
 {
-  "actualizado_el": "2026-11-30T04:34:25.025385",
+  "actualizado_el": "2026-11-30T15:31:19.600918",
   "total_ofertas": 300,
   "ofertas": [
+    {
+      "id": 1433,
+      "tienda": "todoclick",
+      "titulo": "Tablet Lenovo Tab M10 HD 2nd Gen, Ram 4GB, 64GB",
+      "url": "https://todoclick.cl/tablets/1996-tablet_lenovo_m10_hd_4g64gb_10m1_hd_iron_za6v0185cl.html",
+      "imagen_url": "",
+      "categoria": "Otros",
+      "precio_internet": 329990,
+      "precio_normal": 335600,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": 335600,
+      "descuento_pct": 2,
+      "ahorro_pesos": 5610,
+      "disponible": false,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2026-11-30 15:30:53",
+      "ultima_revision": "2026-11-30 15:25:25"
+    },
+    {
+      "id": 2799,
+      "tienda": "easy",
+      "titulo": "Ursus Trotter Aspiradora arrastre 2200W UT-KRAFT(DIG) azul Ursus Trotter",
+      "url": "https://www.easy.cl/aspiradora-arrastre-2200w-ut-kraftdig-azul-ursus-trotter-1285315/p",
+      "imagen_url": "",
+      "categoria": "Electrohogar",
+      "precio_internet": 69990,
+      "precio_normal": 69990,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": null,
+      "descuento_pct": 0,
+      "ahorro_pesos": 0,
+      "disponible": true,
+      "regla": "Descuento Histórico",
+      "tiene_alerta": true,
+      "fecha_alerta": "2026-11-30 15:27:37",
+      "ultima_revision": "2026-11-30 15:27:36"
+    },
     {
       "id": 1405,
       "tienda": "todoclick",
@@ -20,7 +60,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-30 04:33:52",
-      "ultima_revision": "2026-11-30 04:28:41"
+      "ultima_revision": "2026-11-30 15:25:15"
     },
     {
       "id": 946,
@@ -40,7 +80,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-30 04:31:46",
-      "ultima_revision": "2026-11-30 04:30:32"
+      "ultima_revision": "2026-11-30 15:27:28"
     },
     {
       "id": 1315,
@@ -60,7 +100,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-29 22:42:39",
-      "ultima_revision": "2026-11-30 04:31:31"
+      "ultima_revision": "2026-11-30 15:28:25"
     },
     {
       "id": 741,
@@ -80,7 +120,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-29 15:37:25",
-      "ultima_revision": "2026-11-30 04:30:06"
+      "ultima_revision": "2026-11-30 15:26:58"
     },
     {
       "id": 1088,
@@ -100,7 +140,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-29 05:58:36",
-      "ultima_revision": "2026-11-30 04:30:53"
+      "ultima_revision": "2026-11-30 15:27:51"
     },
     {
       "id": 1246,
@@ -120,7 +160,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-29 05:58:06",
-      "ultima_revision": "2026-11-30 04:31:21"
+      "ultima_revision": "2026-11-30 15:28:17"
     },
     {
       "id": 1231,
@@ -140,7 +180,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-29 05:57:28",
-      "ultima_revision": "2026-11-30 04:31:17"
+      "ultima_revision": "2026-11-30 15:28:13"
     },
     {
       "id": 1222,
@@ -160,7 +200,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-29 05:57:13",
-      "ultima_revision": "2026-11-30 04:31:17"
+      "ultima_revision": "2026-11-30 15:28:13"
     },
     {
       "id": 4263,
@@ -200,7 +240,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-29 05:56:43",
-      "ultima_revision": "2026-11-30 04:30:43"
+      "ultima_revision": "2026-11-30 15:27:42"
     },
     {
       "id": 4610,
@@ -5961,52 +6001,12 @@
       "tiene_alerta": true,
       "fecha_alerta": "2026-11-28 23:59:26",
       "ultima_revision": "2026-11-28 23:59:26"
-    },
-    {
-      "id": 4236,
-      "tienda": "paris",
-      "titulo": "iPhone 18 Pro 256GB Negro Liberado",
-      "url": "https://www.paris.cl/iphone-18-pro-256gb-negro-liberado-605571999.html",
-      "imagen_url": "https://cl-dam-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/792x1068/cl/paris/605571999/variant/6aa1bda0929f01be9827c24b/images/cf356ef6-21ad-48f2-80e0-d821d91001d5/605571999-0000-001.jpg",
-      "categoria": "Telefonía y Wearables",
-      "precio_internet": 1549990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-11-28 23:59:26",
-      "ultima_revision": "2026-11-28 23:59:25"
-    },
-    {
-      "id": 3090,
-      "tienda": "paris",
-      "titulo": "Smartphone Redmi Note 17 Pro 5G 256GB 6.83'' Azul Liberado + Audífonos Bluetooth",
-      "url": "https://www.paris.cl/smartphone-redmi-note-17-pro-5g-256gb-683-azul-liberado-audifonos-bluetooth-562606999.html",
-      "imagen_url": "https://cl-dam-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/792x1068/cl/paris/562606999/variant/6aa97736d8d7e6638e1e5135/images/a8e63799-9f62-4494-a9ae-0573f913a0ca/562606999-0000-001.jpg",
-      "categoria": "Telefonía y Wearables",
-      "precio_internet": 499990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-11-28 23:59:25",
-      "ultima_revision": "2026-11-28 23:59:25"
     }
   ],
   "estadisticas": {
-    "total_productos": 4880,
+    "total_productos": 4881,
     "tiendas": 62,
-    "alertas_enviadas": 8566,
+    "alertas_enviadas": 8568,
     "descuento_maximo": 33
   }
 }
