@@ -1,7 +1,127 @@
 {
-  "actualizado_el": "2026-12-13T23:13:19.628885",
+  "actualizado_el": "2026-12-14T11:04:54.511076",
   "total_ofertas": 300,
   "ofertas": [
+    {
+      "id": 4106,
+      "tienda": "travel-tienda",
+      "titulo": "Cafetera Gaggia Magenta Plus",
+      "url": "https://tienda.travel.cl/cafeteras/cafetera-gaggia-magenta-plus/SKU99299",
+      "imagen_url": "",
+      "categoria": "Electrohogar",
+      "precio_internet": 879990,
+      "precio_normal": 879990,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": null,
+      "descuento_pct": 0,
+      "ahorro_pesos": 0,
+      "disponible": true,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2026-12-14 11:04:41",
+      "ultima_revision": "2026-12-14 11:01:09"
+    },
+    {
+      "id": 4088,
+      "tienda": "pc-factory",
+      "titulo": "Forerunner 165, GPS, Black/Slate Grey, EMEA",
+      "url": "https://www.pcfactory.cl/producto/52126-garmin-forerunner-165-gps-black-slate-grey-emea",
+      "imagen_url": "",
+      "categoria": "Otros",
+      "precio_internet": 279990,
+      "precio_normal": 288690,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": 288690,
+      "descuento_pct": 3,
+      "ahorro_pesos": 8700,
+      "disponible": true,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2026-12-14 11:04:08",
+      "ultima_revision": "2026-12-14 11:00:12"
+    },
+    {
+      "id": 4591,
+      "tienda": "falabella-marketplace",
+      "titulo": "GARMIN Forerunner 165 Mist GreyWhitestone GARMIN",
+      "url": "https://www.falabella.com/falabella-cl/product/131611819/Forerunner-165-Mist-GreyWhitestone-GARMIN/131611820",
+      "imagen_url": "",
+      "categoria": "Otros",
+      "precio_internet": 329990,
+      "precio_normal": 329990,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": null,
+      "descuento_pct": 0,
+      "ahorro_pesos": 0,
+      "disponible": true,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2026-12-14 11:03:36",
+      "ultima_revision": "2026-12-14 11:00:12"
+    },
+    {
+      "id": 1134,
+      "tienda": "sodimac",
+      "titulo": "ALBIN TROTTER Parrilla Eléctrica 1800 W Negro AT-MD SMOKELESS",
+      "url": "https://www.sodimac.cl/sodimac-cl/articulo/110586274/product/110586276",
+      "imagen_url": "",
+      "categoria": "Otros",
+      "precio_internet": 154990,
+      "precio_normal": 154990,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": null,
+      "descuento_pct": 0,
+      "ahorro_pesos": 0,
+      "disponible": true,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2026-12-14 11:03:18",
+      "ultima_revision": "2026-12-14 11:01:21"
+    },
+    {
+      "id": 1617,
+      "tienda": "ripley",
+      "titulo": "FREEZER HORIZONTAL MIDEA MFH-1000B131 99L DUAL BLANCO (Blanco)",
+      "url": "https://simple.ripley.cl/freezer-horizontal-midea-mfh-1000b131-99l-dual-blanco-2000380129573p",
+      "imagen_url": "",
+      "categoria": "Otros",
+      "precio_internet": 149990,
+      "precio_normal": 149990,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": null,
+      "descuento_pct": 0,
+      "ahorro_pesos": 0,
+      "disponible": true,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2026-12-14 11:02:52",
+      "ultima_revision": "2026-12-14 11:00:37"
+    },
+    {
+      "id": 4910,
+      "tienda": "hites",
+      "titulo": "Freidora de Aire Oster CKSTAF40WDDF / 4 Litros",
+      "url": "https://www.hites.com/freidora-de-aire-oster-ckstaf40wddf-4-litros-945725001.html",
+      "imagen_url": "",
+      "categoria": "Electrohogar",
+      "precio_internet": 59990,
+      "precio_normal": 59990,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": null,
+      "descuento_pct": 0,
+      "ahorro_pesos": 0,
+      "disponible": true,
+      "regla": "Descuento Histórico",
+      "tiene_alerta": true,
+      "fecha_alerta": "2026-12-14 11:01:04",
+      "ultima_revision": "2026-12-14 11:01:03"
+    },
     {
       "id": 1089,
       "tienda": "sodimac",
@@ -20,7 +140,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-13 06:50:56",
-      "ultima_revision": "2026-12-13 23:09:39"
+      "ultima_revision": "2026-12-14 11:01:12"
     },
     {
       "id": 5171,
@@ -40,7 +160,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-13 06:49:15",
-      "ultima_revision": "2026-12-13 23:07:31"
+      "ultima_revision": "2026-12-14 10:59:28"
     },
     {
       "id": 5060,
@@ -60,7 +180,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-13 06:49:10",
-      "ultima_revision": "2026-12-13 23:07:31"
+      "ultima_revision": "2026-12-14 10:59:28"
     },
     {
       "id": 4774,
@@ -240,7 +360,7 @@
       "regla": "Descuento Histórico",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-12 16:28:17",
-      "ultima_revision": "2026-12-13 23:09:43"
+      "ultima_revision": "2026-12-14 11:01:16"
     },
     {
       "id": 3453,
@@ -5220,7 +5340,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-12 00:45:48",
-      "ultima_revision": "2026-12-13 23:09:31"
+      "ultima_revision": "2026-12-14 11:01:03"
     },
     {
       "id": 1012,
@@ -5229,8 +5349,8 @@
       "url": "https://www.sodimac.cl/sodimac-cl/articulo/113214656/product/113214662",
       "imagen_url": "",
       "categoria": "Electrohogar",
-      "precio_internet": 139790,
-      "precio_normal": 139790,
+      "precio_internet": 169990,
+      "precio_normal": 169990,
       "precio_tarjeta": null,
       "tarjeta_asociada": null,
       "precio_referencia": null,
@@ -5240,7 +5360,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-12 00:45:43",
-      "ultima_revision": "2026-12-13 23:09:31"
+      "ultima_revision": "2026-12-14 11:01:03"
     },
     {
       "id": 1016,
@@ -5249,8 +5369,8 @@
       "url": "https://www.sodimac.cl/sodimac-cl/articulo/129953284/product/129953285",
       "imagen_url": "",
       "categoria": "Electrohogar",
-      "precio_internet": 119790,
-      "precio_normal": 119790,
+      "precio_internet": 139990,
+      "precio_normal": 139990,
       "precio_tarjeta": null,
       "tarjeta_asociada": null,
       "precio_referencia": null,
@@ -5260,7 +5380,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-12 00:45:19",
-      "ultima_revision": "2026-12-13 23:09:31"
+      "ultima_revision": "2026-12-14 11:01:03"
     },
     {
       "id": 5081,
@@ -5300,7 +5420,7 @@
       "regla": "Descuento Histórico",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-12 00:43:55",
-      "ultima_revision": "2026-12-13 23:09:51"
+      "ultima_revision": "2026-12-14 11:01:26"
     },
     {
       "id": 4371,
@@ -5340,7 +5460,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-11 06:59:41",
-      "ultima_revision": "2026-12-13 23:09:04"
+      "ultima_revision": "2026-12-14 11:00:37"
     },
     {
       "id": 5073,
@@ -5360,7 +5480,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-11 06:59:14",
-      "ultima_revision": "2026-12-13 23:07:50"
+      "ultima_revision": "2026-12-14 10:59:43"
     },
     {
       "id": 985,
@@ -5380,7 +5500,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-10 13:24:39",
-      "ultima_revision": "2026-12-13 23:09:28"
+      "ultima_revision": "2026-12-14 11:00:59"
     },
     {
       "id": 984,
@@ -5400,7 +5520,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-10 13:24:34",
-      "ultima_revision": "2026-12-13 23:09:28"
+      "ultima_revision": "2026-12-14 11:00:59"
     },
     {
       "id": 1127,
@@ -5420,7 +5540,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-10 13:24:03",
-      "ultima_revision": "2026-12-13 23:09:43"
+      "ultima_revision": "2026-12-14 11:01:16"
     },
     {
       "id": 1214,
@@ -5440,7 +5560,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-10 13:23:22",
-      "ultima_revision": "2026-12-13 23:10:03"
+      "ultima_revision": "2026-12-14 11:01:34"
     },
     {
       "id": 703,
@@ -5480,7 +5600,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-09 23:41:45",
-      "ultima_revision": "2026-12-13 23:09:24"
+      "ultima_revision": "2026-12-14 11:00:55"
     },
     {
       "id": 938,
@@ -5500,7 +5620,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-09 23:41:13",
-      "ultima_revision": "2026-12-13 23:09:19"
+      "ultima_revision": "2026-12-14 11:00:50"
     },
     {
       "id": 937,
@@ -5520,7 +5640,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-09 23:41:09",
-      "ultima_revision": "2026-12-13 23:09:19"
+      "ultima_revision": "2026-12-14 11:00:50"
     },
     {
       "id": 1152,
@@ -5540,7 +5660,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-09 23:39:42",
-      "ultima_revision": "2026-12-13 23:09:47"
+      "ultima_revision": "2026-12-14 11:01:21"
     },
     {
       "id": 4755,
@@ -5881,132 +6001,12 @@
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-09 08:53:08",
       "ultima_revision": "2026-12-12 16:25:53"
-    },
-    {
-      "id": 4875,
-      "tienda": "paris",
-      "titulo": "Pantalón Matilde",
-      "url": "https://www.paris.cl/pantalon-matilde-435270.html",
-      "imagen_url": "https://cl-dam-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/792x1068/cl/paris/435270/variant/69bc0e7b36799d589a63eae7/images/15ccd86d-89bc-490b-adf3-43720d6678ea/435270-0001-001.jpg",
-      "categoria": "Ropa y Vestuario",
-      "precio_internet": 34990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-09 08:53:08",
-      "ultima_revision": "2026-12-12 16:25:53"
-    },
-    {
-      "id": 5056,
-      "tienda": "paris",
-      "titulo": "Polera Estampada en el Pecho",
-      "url": "https://www.paris.cl/polera-estampada-en-el-pecho-428886.html",
-      "imagen_url": "https://cl-dam-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/792x1068/cl/paris/428886/variant/69b2fef46baf91dc9873d351/images/c2cded26-3b8e-4c11-94ac-ed541dcf332f/428886-0010-001.jpg",
-      "categoria": "Ropa y Vestuario",
-      "precio_internet": 14990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-09 08:53:08",
-      "ultima_revision": "2026-12-12 16:25:52"
-    },
-    {
-      "id": 3429,
-      "tienda": "paris",
-      "titulo": "Pantalón Buzo Jogger Interior Felpa",
-      "url": "https://www.paris.cl/pantalon-buzo-jogger-interior-felpa-668058.html",
-      "imagen_url": "https://cl-dam-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/792x1068/cl/paris/668058/variant/6894e7c74f1dbc29788f4a8b/images/0e7c7675-47eb-4c09-990b-7ed915bbf9bc/668058-0050-001.jpg",
-      "categoria": "Ropa y Vestuario",
-      "precio_internet": 19990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-09 08:53:07",
-      "ultima_revision": "2026-12-12 16:25:53"
-    },
-    {
-      "id": 4858,
-      "tienda": "paris",
-      "titulo": "Polera Ess - 2 Color No. 1 Logo Tee",
-      "url": "https://www.paris.cl/polera-ess-2-color-no-1-logo-tee-874977.html",
-      "imagen_url": "https://cl-dam-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/792x1068/cl/paris/874977/variant/68c199af39f6615fcbb08ac0/images/458a983c-ae95-4a59-ae73-8a6fec927324/874977-0001-001.jpg",
-      "categoria": "Ropa y Vestuario",
-      "precio_internet": 14990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-09 08:53:07",
-      "ultima_revision": "2026-12-12 16:25:52"
-    },
-    {
-      "id": 5055,
-      "tienda": "paris",
-      "titulo": "Biker Nicola",
-      "url": "https://www.paris.cl/biker-nicola-435295.html",
-      "imagen_url": "https://cl-dam-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/792x1068/cl/paris/435295/variant/69bc0e7e36799d589a63ed67/images/36eceb67-6d56-49a0-a0c5-21ecef18a8c8/435295-0001-001.jpg",
-      "categoria": "Otros",
-      "precio_internet": 19990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-09 08:53:07",
-      "ultima_revision": "2026-12-12 16:25:52"
-    },
-    {
-      "id": 4866,
-      "tienda": "paris",
-      "titulo": "Short M Tad Essentials 5\" Woven",
-      "url": "https://www.paris.cl/short-m-tad-essentials-5-woven-874621.html",
-      "imagen_url": "https://cl-dam-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/792x1068/paris/874621/variant/images/04f5d170-35da-4f04-870b-449046efea20/874621-0001-001.jpg",
-      "categoria": "Ropa y Vestuario",
-      "precio_internet": 19990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-09 08:53:06",
-      "ultima_revision": "2026-12-12 16:25:52"
     }
   ],
   "estadisticas": {
-    "total_productos": 5182,
+    "total_productos": 5186,
     "tiendas": 63,
-    "alertas_enviadas": 9648,
+    "alertas_enviadas": 9654,
     "descuento_maximo": 54
   }
 }
