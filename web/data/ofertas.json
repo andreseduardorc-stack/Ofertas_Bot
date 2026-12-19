@@ -1,7 +1,27 @@
 {
-  "actualizado_el": "2026-12-19T15:04:19.671530",
+  "actualizado_el": "2026-12-19T18:42:14.952107",
   "total_ofertas": 300,
   "ofertas": [
+    {
+      "id": 887,
+      "tienda": "tienda-oficial-lg",
+      "titulo": "WD10WVC4S6 - Lavadora Secadora 10,5Kg/6Kg con AIDD™",
+      "url": "https://www.lg.com/cl/lavadoras/lavadoras-carga-frontal/wd10wvc4s6/",
+      "imagen_url": "",
+      "categoria": "Electrohogar",
+      "precio_internet": 649990,
+      "precio_normal": 649990,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": null,
+      "descuento_pct": 0,
+      "ahorro_pesos": 0,
+      "disponible": false,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2026-12-19 18:41:06",
+      "ultima_revision": "2026-12-19 18:38:20"
+    },
     {
       "id": 4737,
       "tienda": "paris",
@@ -5981,32 +6001,12 @@
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-19 14:29:21",
       "ultima_revision": "2026-12-19 14:29:20"
-    },
-    {
-      "id": 2199,
-      "tienda": "falabella",
-      "titulo": "Polera Manga Corta Mujer Fratta",
-      "url": "https://www.falabella.com/falabella-cl/product/883611699/POLERA-POLYESTE-TS.W.PERBA",
-      "imagen_url": "https://media.falabella.com/falabellaCL/883611708_1/public",
-      "categoria": "Ropa y Vestuario",
-      "precio_internet": 4990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-19 14:29:13",
-      "ultima_revision": "2026-12-19 14:29:13"
     }
   ],
   "estadisticas": {
     "total_productos": 5435,
     "tiendas": 63,
-    "alertas_enviadas": 10367,
+    "alertas_enviadas": 10368,
     "descuento_maximo": 40
   }
 }
