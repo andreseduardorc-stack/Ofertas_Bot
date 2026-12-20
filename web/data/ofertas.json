@@ -1,7 +1,27 @@
 {
-  "actualizado_el": "2026-12-20T07:06:57.347017",
+  "actualizado_el": "2026-12-20T12:13:27.746661",
   "total_ofertas": 300,
   "ofertas": [
+    {
+      "id": 5475,
+      "tienda": "notebookstore",
+      "titulo": "Procesador AMD Ryzen 5 5600X | 6-Core, 3,7Ghz (4,6Ghz Max Boost), Socket AM4, 65W TDP, 12 Hilos",
+      "url": "https://notebookstore.cl/procesador-ryzen-5-5600x",
+      "imagen_url": "",
+      "categoria": "Computación",
+      "precio_internet": 426962,
+      "precio_normal": 441990,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": 441990,
+      "descuento_pct": 3,
+      "ahorro_pesos": 15028,
+      "disponible": true,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2026-12-20 12:11:00",
+      "ultima_revision": "2026-12-20 12:08:03"
+    },
     {
       "id": 4991,
       "tienda": "paris",
@@ -2040,7 +2060,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-19 18:41:06",
-      "ultima_revision": "2026-12-20 07:02:32"
+      "ultima_revision": "2026-12-20 12:09:37"
     },
     {
       "id": 4737,
@@ -5981,32 +6001,12 @@
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-19 14:38:34",
       "ultima_revision": "2026-12-20 06:40:08"
-    },
-    {
-      "id": 3153,
-      "tienda": "paris",
-      "titulo": "Refrigerador Side by Side No Frost 553 Litros",
-      "url": "https://www.paris.cl/refrigerador-side-by-side-no-frost-553-litros-mdrs710fgedxw-425750999.html",
-      "imagen_url": "https://cl-dam-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/792x1068/cl/paris/425750999/variant/69aab55140764e073327a170/images/6be22e61-40f9-45d4-94a0-fef6b23a2207/425750999-0000-001.jpg",
-      "categoria": "Electrohogar",
-      "precio_internet": 639990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-19 14:38:33",
-      "ultima_revision": "2026-12-20 06:40:08"
     }
   ],
   "estadisticas": {
     "total_productos": 5479,
     "tiendas": 63,
-    "alertas_enviadas": 10470,
+    "alertas_enviadas": 10471,
     "descuento_maximo": 60
   }
 }
