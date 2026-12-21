@@ -1,7 +1,27 @@
 {
-  "actualizado_el": "2026-12-20T21:06:24.419112",
+  "actualizado_el": "2026-12-21T00:48:45.685013",
   "total_ofertas": 300,
   "ofertas": [
+    {
+      "id": 639,
+      "tienda": "tienda-entel",
+      "titulo": "Apple Iphone 13, 128 GB Blanco Estelar",
+      "url": "https://miportal.entel.cl/personas/producto/prod1720054",
+      "imagen_url": "",
+      "categoria": "Telefonía y Wearables",
+      "precio_internet": 569990,
+      "precio_normal": 887990,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": 887990,
+      "descuento_pct": 36,
+      "ahorro_pesos": 318000,
+      "disponible": false,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2026-12-21 00:48:03",
+      "ultima_revision": "2026-12-21 00:43:59"
+    },
     {
       "id": 574,
       "tienda": "wei",
@@ -20,7 +40,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-20 21:05:54",
-      "ultima_revision": "2026-12-20 21:01:10"
+      "ultima_revision": "2026-12-21 00:43:49"
     },
     {
       "id": 2541,
@@ -40,7 +60,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-20 21:05:27",
-      "ultima_revision": "2026-12-20 21:02:23"
+      "ultima_revision": "2026-12-21 00:45:03"
     },
     {
       "id": 5487,
@@ -380,7 +400,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-20 12:11:00",
-      "ultima_revision": "2026-12-20 21:00:45"
+      "ultima_revision": "2026-12-21 00:43:22"
     },
     {
       "id": 4991,
@@ -2420,7 +2440,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-19 18:41:06",
-      "ultima_revision": "2026-12-20 21:01:59"
+      "ultima_revision": "2026-12-21 00:44:39"
     },
     {
       "id": 4737,
@@ -5981,32 +6001,12 @@
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-19 14:40:14",
       "ultima_revision": "2026-12-20 17:26:50"
-    },
-    {
-      "id": 5362,
-      "tienda": "paris",
-      "titulo": "Audifonos Inalámbricos Xiaomi Redmi Buds 6 Play Bluetooth 5.4",
-      "url": "https://www.paris.cl/audifonos-inalambricos-xiaomi-redmi-buds-6-play-bluetooth-54-MKVEVQU9DR.html",
-      "imagen_url": "https://cl-cenco-pim-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/792x1068/prd-cl/product-medias/19897423-3d6a-428c-a27d-fe1029c80b3d/MKVEVQU9DR/MKVEVQU9DR-1/1787170377766-MKVEVQU9DR-1-1.jpg",
-      "categoria": "Telefonía y Wearables",
-      "precio_internet": 19990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-19 14:40:14",
-      "ultima_revision": "2026-12-20 17:26:50"
     }
   ],
   "estadisticas": {
     "total_productos": 5492,
     "tiendas": 63,
-    "alertas_enviadas": 10489,
+    "alertas_enviadas": 10490,
     "descuento_maximo": 60
   }
 }
