@@ -1,7 +1,47 @@
 {
-  "actualizado_el": "2026-12-27T00:11:48.321878",
+  "actualizado_el": "2026-12-27T04:41:31.033926",
   "total_ofertas": 300,
   "ofertas": [
+    {
+      "id": 5225,
+      "tienda": "abc",
+      "titulo": "Aire Acondicionado Portátil Kendal Eva III Pro WiFi 9000 BTU",
+      "url": "https://www.abc.cl/aire-acondicionado-portatil-kendal-eva-iii-pro-wifi-9000-btu/27116841.html",
+      "imagen_url": "",
+      "categoria": "Electrohogar",
+      "precio_internet": 412990,
+      "precio_normal": 412990,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": null,
+      "descuento_pct": 0,
+      "ahorro_pesos": 0,
+      "disponible": true,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2026-12-27 04:40:52",
+      "ultima_revision": "2026-12-27 04:38:28"
+    },
+    {
+      "id": 5691,
+      "tienda": "tienda-movistar",
+      "titulo": "Apple iPhone 14 128GB Blanco Estelar",
+      "url": "https://catalogo.movistar.cl/tienda/apple-iphone-14-128gb-starlight",
+      "imagen_url": "",
+      "categoria": "Telefonía y Wearables",
+      "precio_internet": 679990,
+      "precio_normal": 679990,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": null,
+      "descuento_pct": 0,
+      "ahorro_pesos": 0,
+      "disponible": false,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2026-12-27 04:38:59",
+      "ultima_revision": "2026-12-27 04:37:05"
+    },
     {
       "id": 1433,
       "tienda": "todoclick",
@@ -20,7 +60,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-27 00:09:25",
-      "ultima_revision": "2026-12-27 00:06:18"
+      "ultima_revision": "2026-12-27 04:36:22"
     },
     {
       "id": 353,
@@ -40,7 +80,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-27 00:08:57",
-      "ultima_revision": "2026-12-27 00:06:28"
+      "ultima_revision": "2026-12-27 04:36:30"
     },
     {
       "id": 5359,
@@ -1280,7 +1320,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-26 16:38:04",
-      "ultima_revision": "2026-12-27 00:06:09"
+      "ultima_revision": "2026-12-27 04:36:13"
     },
     {
       "id": 741,
@@ -1300,7 +1340,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-26 03:23:43",
-      "ultima_revision": "2026-12-27 00:07:24"
+      "ultima_revision": "2026-12-27 04:37:25"
     },
     {
       "id": 1088,
@@ -1320,11 +1360,11 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-26 03:22:00",
-      "ultima_revision": "2026-12-27 00:08:13"
+      "ultima_revision": "2026-12-27 04:38:10"
     },
     {
       "id": 5668,
-      "tienda": "entel",
+      "tienda": "tienda-entel",
       "titulo": "Apple iPhone 14 Pro, 128 GB Negro Espacial",
       "url": "https://miportal.entel.cl/personas/producto/prod1950064",
       "imagen_url": "",
@@ -1340,7 +1380,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-26 03:21:57",
-      "ultima_revision": "2026-12-27 00:07:06"
+      "ultima_revision": "2026-12-27 04:37:05"
     },
     {
       "id": 4992,
@@ -4300,7 +4340,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-25 17:39:26",
-      "ultima_revision": "2026-12-27 00:08:35"
+      "ultima_revision": "2026-12-27 04:38:33"
     },
     {
       "id": 1245,
@@ -4320,7 +4360,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-25 17:39:21",
-      "ultima_revision": "2026-12-27 00:08:35"
+      "ultima_revision": "2026-12-27 04:38:33"
     },
     {
       "id": 1231,
@@ -4340,7 +4380,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-25 17:38:47",
-      "ultima_revision": "2026-12-27 00:08:30"
+      "ultima_revision": "2026-12-27 04:38:28"
     },
     {
       "id": 4876,
@@ -4360,7 +4400,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-25 17:38:15",
-      "ultima_revision": "2026-12-27 00:08:04"
+      "ultima_revision": "2026-12-27 04:38:04"
     },
     {
       "id": 1212,
@@ -4380,7 +4420,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-25 10:30:41",
-      "ultima_revision": "2026-12-27 00:08:30"
+      "ultima_revision": "2026-12-27 04:38:28"
     },
     {
       "id": 4262,
@@ -4400,7 +4440,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-25 10:29:35",
-      "ultima_revision": "2026-12-27 00:07:14"
+      "ultima_revision": "2026-12-27 04:37:14"
     },
     {
       "id": 4238,
@@ -4420,7 +4460,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-25 10:28:36",
-      "ultima_revision": "2026-12-27 00:08:04"
+      "ultima_revision": "2026-12-27 04:38:04"
     },
     {
       "id": 3499,
@@ -4440,7 +4480,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-25 02:47:19",
-      "ultima_revision": "2026-12-27 00:07:31"
+      "ultima_revision": "2026-12-27 04:37:35"
     },
     {
       "id": 1158,
@@ -4460,7 +4500,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-25 02:46:53",
-      "ultima_revision": "2026-12-27 00:08:24"
+      "ultima_revision": "2026-12-27 04:38:20"
     },
     {
       "id": 4170,
@@ -4480,7 +4520,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-25 02:45:45",
-      "ultima_revision": "2026-12-27 00:08:10"
+      "ultima_revision": "2026-12-27 04:38:06"
     },
     {
       "id": 2801,
@@ -4500,7 +4540,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-25 02:45:03",
-      "ultima_revision": "2026-12-27 00:07:59"
+      "ultima_revision": "2026-12-27 04:37:59"
     },
     {
       "id": 2436,
@@ -4520,7 +4560,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-25 02:44:48",
-      "ultima_revision": "2026-12-27 00:08:10"
+      "ultima_revision": "2026-12-27 04:38:06"
     },
     {
       "id": 2435,
@@ -4540,7 +4580,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-25 02:44:45",
-      "ultima_revision": "2026-12-27 00:08:10"
+      "ultima_revision": "2026-12-27 04:38:06"
     },
     {
       "id": 2316,
@@ -4560,7 +4600,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-24 22:27:45",
-      "ultima_revision": "2026-12-27 00:07:45"
+      "ultima_revision": "2026-12-27 04:37:48"
     },
     {
       "id": 4155,
@@ -4580,7 +4620,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-24 22:27:34",
-      "ultima_revision": "2026-12-27 00:08:10"
+      "ultima_revision": "2026-12-27 04:38:06"
     },
     {
       "id": 4136,
@@ -4600,7 +4640,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-24 22:26:54",
-      "ultima_revision": "2026-12-27 00:08:10"
+      "ultima_revision": "2026-12-27 04:38:06"
     },
     {
       "id": 4130,
@@ -4620,7 +4660,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-24 22:26:50",
-      "ultima_revision": "2026-12-27 00:07:59"
+      "ultima_revision": "2026-12-27 04:37:59"
     },
     {
       "id": 4106,
@@ -4640,7 +4680,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-24 22:26:47",
-      "ultima_revision": "2026-12-27 00:08:10"
+      "ultima_revision": "2026-12-27 04:38:06"
     },
     {
       "id": 2935,
@@ -4660,7 +4700,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-24 22:25:53",
-      "ultima_revision": "2026-12-27 00:08:30"
+      "ultima_revision": "2026-12-27 04:38:28"
     },
     {
       "id": 4990,
@@ -5961,52 +6001,12 @@
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-24 17:11:38",
       "ultima_revision": "2026-12-26 21:04:16"
-    },
-    {
-      "id": 3337,
-      "tienda": "paris",
-      "titulo": "Parka Cuello Alto Acolchada",
-      "url": "https://www.paris.cl/parka-cuello-alto-acolchada-380913.html",
-      "imagen_url": "https://cl-dam-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/792x1068/cl/paris/380913/variant/6968e0c6be6b409c547644d2/images/cf8f62c6-80a2-4a16-849c-4d0566118975/380913-0001-001.jpg",
-      "categoria": "Ropa y Vestuario",
-      "precio_internet": 52990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-24 17:11:37",
-      "ultima_revision": "2026-12-26 21:04:16"
-    },
-    {
-      "id": 4356,
-      "tienda": "paris",
-      "titulo": "Chaqueta Style Joanne",
-      "url": "https://www.paris.cl/chaqueta-style-joanne-449824.html",
-      "imagen_url": "https://cl-dam-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/792x1068/cl/paris/449824/variant/69d3ab95e6cdc51eeae07613/images/c13bf362-5ab9-43e9-8b13-dc2e576e5bd2/449824-0640-001.jpg",
-      "categoria": "Ropa y Vestuario",
-      "precio_internet": 69990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-24 17:11:37",
-      "ultima_revision": "2026-12-26 21:04:16"
     }
   ],
   "estadisticas": {
-    "total_productos": 5689,
-    "tiendas": 63,
-    "alertas_enviadas": 11404,
+    "total_productos": 5696,
+    "tiendas": 62,
+    "alertas_enviadas": 11406,
     "descuento_maximo": 58
   }
 }
