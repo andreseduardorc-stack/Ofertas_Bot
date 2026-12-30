@@ -1,7 +1,27 @@
 {
-  "actualizado_el": "2026-12-30T18:08:08.829151",
+  "actualizado_el": "2026-12-30T23:18:39.093375",
   "total_ofertas": 300,
   "ofertas": [
+    {
+      "id": 1190,
+      "tienda": "sodimac",
+      "titulo": "SPLENDID Aire acondicionado split inverter 9000BTU frio/calor WIFI",
+      "url": "https://www.sodimac.cl/sodimac-cl/articulo/110003971/product/110003972",
+      "imagen_url": "",
+      "categoria": "Electrohogar",
+      "precio_internet": 449990,
+      "precio_normal": 449990,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": null,
+      "descuento_pct": 0,
+      "ahorro_pesos": 0,
+      "disponible": true,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2026-12-30 23:18:16",
+      "ultima_revision": "2026-12-30 23:15:35"
+    },
     {
       "id": 5524,
       "tienda": "falabella",
@@ -5981,32 +6001,12 @@
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-30 17:22:24",
       "ultima_revision": "2026-12-30 17:22:23"
-    },
-    {
-      "id": 5293,
-      "tienda": "falabella",
-      "titulo": "Chaqueta Efecto Cuero Mujer Sybilla",
-      "url": "https://www.falabella.com/falabella-cl/product/883989700/chaqueta-efecto-cuero-mujer-sybilla",
-      "imagen_url": "https://media.falabella.com/falabellaCL/883989701_1/public",
-      "categoria": "Ropa y Vestuario",
-      "precio_internet": 34990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-30 17:22:19",
-      "ultima_revision": "2026-12-30 17:22:19"
     }
   ],
   "estadisticas": {
-    "total_productos": 5815,
+    "total_productos": 5819,
     "tiendas": 66,
-    "alertas_enviadas": 12038,
+    "alertas_enviadas": 12039,
     "descuento_maximo": 57
   }
 }
