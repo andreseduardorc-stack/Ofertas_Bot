@@ -1,7 +1,47 @@
 {
-  "actualizado_el": "2026-12-31T04:02:55.912668",
+  "actualizado_el": "2026-12-31T12:34:30.586166",
   "total_ofertas": 300,
   "ofertas": [
+    {
+      "id": 744,
+      "tienda": "winpy",
+      "titulo": "Parlantes Gamer Logitech G560 Lightsync (Bluetooth, 3.5mm)",
+      "url": "https://www.winpy.cl/venta/parlantes-gamer-logitech-g560-lightsync-bluetooth-3-5mm/",
+      "imagen_url": "",
+      "categoria": "Audio, TV y Consolas",
+      "precio_internet": 348384,
+      "precio_normal": 366720,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": 366720,
+      "descuento_pct": 5,
+      "ahorro_pesos": 18336,
+      "disponible": true,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2026-12-31 12:34:12",
+      "ultima_revision": "2026-12-31 12:29:59"
+    },
+    {
+      "id": 2541,
+      "tienda": "sodimac",
+      "titulo": "KITCHEN IT Freidora de Aire 12 Litros Max Edition",
+      "url": "https://www.sodimac.cl/sodimac-cl/articulo/131754938/product/131754939",
+      "imagen_url": "",
+      "categoria": "Electrohogar",
+      "precio_internet": 159990,
+      "precio_normal": 159990,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": null,
+      "descuento_pct": 0,
+      "ahorro_pesos": 0,
+      "disponible": true,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2026-12-31 12:34:03",
+      "ultima_revision": "2026-12-31 12:30:41"
+    },
     {
       "id": 1190,
       "tienda": "sodimac",
@@ -20,7 +60,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-30 23:18:16",
-      "ultima_revision": "2026-12-31 03:59:47"
+      "ultima_revision": "2026-12-31 12:31:10"
     },
     {
       "id": 5524,
@@ -5961,52 +6001,12 @@
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-30 17:22:38",
       "ultima_revision": "2026-12-30 17:22:37"
-    },
-    {
-      "id": 1846,
-      "tienda": "falabella",
-      "titulo": "Chaqueta Con Tachas Mujer Americanino",
-      "url": "https://www.falabella.com/falabella-cl/product/883852011/chaqueta-con-tachas-mujer-americanino",
-      "imagen_url": "https://media.falabella.com/falabellaCL/883852012_1/public",
-      "categoria": "Ropa y Vestuario",
-      "precio_internet": 35990,
-      "precio_normal": 59990,
-      "precio_tarjeta": 29990,
-      "tarjeta_asociada": "CMR",
-      "precio_referencia": 59990,
-      "descuento_pct": 40,
-      "ahorro_pesos": 24000,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-30 17:22:33",
-      "ultima_revision": "2026-12-30 17:22:33"
-    },
-    {
-      "id": 1840,
-      "tienda": "falabella",
-      "titulo": "Blazer con Lino Mujer Basement",
-      "url": "https://www.falabella.com/falabella-cl/product/883857712/blazer-con-lino-mujer-basement",
-      "imagen_url": "https://media.falabella.com/falabellaCL/883857713_1/public",
-      "categoria": "Otros",
-      "precio_internet": 29990,
-      "precio_normal": 49990,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": 49990,
-      "descuento_pct": 40,
-      "ahorro_pesos": 20000,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-30 17:22:24",
-      "ultima_revision": "2026-12-30 17:22:23"
     }
   ],
   "estadisticas": {
     "total_productos": 5821,
     "tiendas": 66,
-    "alertas_enviadas": 12039,
+    "alertas_enviadas": 12041,
     "descuento_maximo": 57
   }
 }
