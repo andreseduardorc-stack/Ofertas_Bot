@@ -1,7 +1,47 @@
 {
-  "actualizado_el": "2026-12-31T12:34:30.586166",
+  "actualizado_el": "2026-12-31T20:07:45.931174",
   "total_ofertas": 300,
   "ofertas": [
+    {
+      "id": 3920,
+      "tienda": "sodimac",
+      "titulo": "SAMSUNG Lavadora Secadora 11/7 kg Blanco WD11TA046BE/ZS",
+      "url": "https://www.sodimac.cl/sodimac-cl/articulo/110081077/product/110081078",
+      "imagen_url": "",
+      "categoria": "Electrohogar",
+      "precio_internet": 465790,
+      "precio_normal": 465790,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": null,
+      "descuento_pct": 0,
+      "ahorro_pesos": 0,
+      "disponible": true,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2026-12-31 20:05:44",
+      "ultima_revision": "2026-12-31 20:03:43"
+    },
+    {
+      "id": 574,
+      "tienda": "wei",
+      "titulo": "LOGITECH Teclado Inalámbrico K780  Negro, Blanco (920-008026)",
+      "url": "https://www.wei.cl/producto/teclado-inalambrico-k780-negro-blanco-920-008026-5a3173ee21",
+      "imagen_url": "",
+      "categoria": "Computación",
+      "precio_internet": 97858,
+      "precio_normal": 106368,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": 106368,
+      "descuento_pct": 8,
+      "ahorro_pesos": 8510,
+      "disponible": true,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2026-12-31 20:05:34",
+      "ultima_revision": "2026-12-31 20:03:06"
+    },
     {
       "id": 744,
       "tienda": "winpy",
@@ -20,7 +60,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-31 12:34:12",
-      "ultima_revision": "2026-12-31 12:29:59"
+      "ultima_revision": "2026-12-31 20:03:30"
     },
     {
       "id": 2541,
@@ -40,7 +80,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-31 12:34:03",
-      "ultima_revision": "2026-12-31 12:30:41"
+      "ultima_revision": "2026-12-31 20:04:01"
     },
     {
       "id": 1190,
@@ -49,8 +89,8 @@
       "url": "https://www.sodimac.cl/sodimac-cl/articulo/110003971/product/110003972",
       "imagen_url": "",
       "categoria": "Electrohogar",
-      "precio_internet": 449990,
-      "precio_normal": 449990,
+      "precio_internet": 299990,
+      "precio_normal": 299990,
       "precio_tarjeta": null,
       "tarjeta_asociada": null,
       "precio_referencia": null,
@@ -60,7 +100,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-30 23:18:16",
-      "ultima_revision": "2026-12-31 12:31:10"
+      "ultima_revision": "2026-12-31 20:04:20"
     },
     {
       "id": 5524,
@@ -5961,52 +6001,12 @@
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-30 17:23:12",
       "ultima_revision": "2026-12-30 17:23:12"
-    },
-    {
-      "id": 5542,
-      "tienda": "falabella",
-      "titulo": "Chaqueta Bomber Vaquera Mujer Mango",
-      "url": "https://www.falabella.com/falabella-cl/product/17766739/chaqueta-bomber-vaquera-mujer-mango",
-      "imagen_url": "https://media.falabella.com/falabellaCL/17766740_1/public",
-      "categoria": "Ropa y Vestuario",
-      "precio_internet": 79990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-30 17:23:02",
-      "ultima_revision": "2026-12-30 17:23:01"
-    },
-    {
-      "id": 5298,
-      "tienda": "falabella",
-      "titulo": "Chaqueta Biker Efecto Cuero Mujer x Paula Fernández",
-      "url": "https://www.falabella.com/falabella-cl/product/884019043/chaqueta-biker-efecto-cuero-mujer-x-paula-fernandez",
-      "imagen_url": "https://media.falabella.com/falabellaCL/884019044_01/public",
-      "categoria": "Ropa y Vestuario",
-      "precio_internet": 39990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-30 17:22:38",
-      "ultima_revision": "2026-12-30 17:22:37"
     }
   ],
   "estadisticas": {
     "total_productos": 5821,
     "tiendas": 66,
-    "alertas_enviadas": 12041,
+    "alertas_enviadas": 12043,
     "descuento_maximo": 57
   }
 }
