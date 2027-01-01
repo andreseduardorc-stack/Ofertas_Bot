@@ -1,7 +1,27 @@
 {
-  "actualizado_el": "2027-01-01T09:54:01.117958",
+  "actualizado_el": "2027-01-01T18:35:17.551702",
   "total_ofertas": 300,
   "ofertas": [
+    {
+      "id": 838,
+      "tienda": "ripley",
+      "titulo": "CONGELADOR VERTICAL MIDEA MFV-1600B208FN 160L BLANCO (Blanco)",
+      "url": "https://simple.ripley.cl/congelador-vertical-midea-mfv-1600b208fn-160l-blanco-2000371957239p",
+      "imagen_url": "",
+      "categoria": "Otros",
+      "precio_internet": 249990,
+      "precio_normal": 249990,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": null,
+      "descuento_pct": 0,
+      "ahorro_pesos": 0,
+      "disponible": true,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2027-01-01 18:34:57",
+      "ultima_revision": "2027-01-01 18:31:16"
+    },
     {
       "id": 5475,
       "tienda": "notebookstore",
@@ -20,7 +40,7 @@
       "regla": "Descuento Histórico",
       "tiene_alerta": true,
       "fecha_alerta": "2027-01-01 09:49:13",
-      "ultima_revision": "2027-01-01 09:49:12"
+      "ultima_revision": "2027-01-01 18:30:19"
     },
     {
       "id": 350,
@@ -40,7 +60,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2027-01-01 01:47:55",
-      "ultima_revision": "2027-01-01 09:49:04"
+      "ultima_revision": "2027-01-01 18:30:09"
     },
     {
       "id": 639,
@@ -60,7 +80,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2027-01-01 01:47:18",
-      "ultima_revision": "2027-01-01 09:49:46"
+      "ultima_revision": "2027-01-01 18:30:47"
     },
     {
       "id": 3920,
@@ -80,7 +100,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-31 20:05:44",
-      "ultima_revision": "2027-01-01 09:50:24"
+      "ultima_revision": "2027-01-01 18:31:21"
     },
     {
       "id": 574,
@@ -100,7 +120,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-31 20:05:34",
-      "ultima_revision": "2027-01-01 09:49:39"
+      "ultima_revision": "2027-01-01 18:30:42"
     },
     {
       "id": 744,
@@ -120,7 +140,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-31 12:34:12",
-      "ultima_revision": "2027-01-01 09:50:03"
+      "ultima_revision": "2027-01-01 18:31:05"
     },
     {
       "id": 2541,
@@ -140,7 +160,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-31 12:34:03",
-      "ultima_revision": "2027-01-01 09:50:42"
+      "ultima_revision": "2027-01-01 18:31:42"
     },
     {
       "id": 1190,
@@ -160,7 +180,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-30 23:18:16",
-      "ultima_revision": "2027-01-01 09:51:00"
+      "ultima_revision": "2027-01-01 18:32:09"
     },
     {
       "id": 5524,
@@ -5981,32 +6001,12 @@
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-30 17:23:38",
       "ultima_revision": "2026-12-30 17:23:38"
-    },
-    {
-      "id": 4961,
-      "tienda": "falabella",
-      "titulo": "Chaqueta Efecto Cuero Hombre Mossimo",
-      "url": "https://www.falabella.com/falabella-cl/product/883778997/chaqueta-hombre-mossimo",
-      "imagen_url": "https://media.falabella.com/falabellaCL/883778998_1/public",
-      "categoria": "Ropa y Vestuario",
-      "precio_internet": 59990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-30 17:23:27",
-      "ultima_revision": "2026-12-30 17:23:27"
     }
   ],
   "estadisticas": {
     "total_productos": 5821,
     "tiendas": 66,
-    "alertas_enviadas": 12046,
+    "alertas_enviadas": 12047,
     "descuento_maximo": 57
   }
 }
