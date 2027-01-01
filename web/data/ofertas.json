@@ -1,7 +1,27 @@
 {
-  "actualizado_el": "2027-01-01T01:49:50.843674",
+  "actualizado_el": "2027-01-01T09:54:01.117958",
   "total_ofertas": 300,
   "ofertas": [
+    {
+      "id": 5475,
+      "tienda": "notebookstore",
+      "titulo": "Procesador AMD Ryzen 5 5600X | 6-Core, 3,7Ghz (4,6Ghz Max Boost), Socket AM4, 65W TDP, 12 Hilos",
+      "url": "https://notebookstore.cl/procesador-ryzen-5-5600x",
+      "imagen_url": "",
+      "categoria": "Computación",
+      "precio_internet": 244388,
+      "precio_normal": 252990,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": 252990,
+      "descuento_pct": 3,
+      "ahorro_pesos": 8602,
+      "disponible": true,
+      "regla": "Descuento Histórico",
+      "tiene_alerta": true,
+      "fecha_alerta": "2027-01-01 09:49:13",
+      "ultima_revision": "2027-01-01 09:49:12"
+    },
     {
       "id": 350,
       "tienda": "wei",
@@ -9,18 +29,18 @@
       "url": "https://www.wei.cl/producto/impresora-multifuncional-laser-monocromatica-dcp-l2540dw-imbro02540",
       "imagen_url": "",
       "categoria": "Otros",
-      "precio_internet": 246501,
-      "precio_normal": 267937,
+      "precio_internet": 247457,
+      "precio_normal": 268975,
       "precio_tarjeta": null,
       "tarjeta_asociada": null,
-      "precio_referencia": 267937,
+      "precio_referencia": 268975,
       "descuento_pct": 8,
-      "ahorro_pesos": 21436,
+      "ahorro_pesos": 21518,
       "disponible": true,
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2027-01-01 01:47:55",
-      "ultima_revision": "2027-01-01 01:44:32"
+      "ultima_revision": "2027-01-01 09:49:04"
     },
     {
       "id": 639,
@@ -40,7 +60,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2027-01-01 01:47:18",
-      "ultima_revision": "2027-01-01 01:45:10"
+      "ultima_revision": "2027-01-01 09:49:46"
     },
     {
       "id": 3920,
@@ -60,7 +80,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-31 20:05:44",
-      "ultima_revision": "2027-01-01 01:45:43"
+      "ultima_revision": "2027-01-01 09:50:24"
     },
     {
       "id": 574,
@@ -69,18 +89,18 @@
       "url": "https://www.wei.cl/producto/teclado-inalambrico-k780-negro-blanco-920-008026-5a3173ee21",
       "imagen_url": "",
       "categoria": "Computación",
-      "precio_internet": 97858,
-      "precio_normal": 106368,
+      "precio_internet": 98238,
+      "precio_normal": 106781,
       "precio_tarjeta": null,
       "tarjeta_asociada": null,
-      "precio_referencia": 106368,
+      "precio_referencia": 106781,
       "descuento_pct": 8,
-      "ahorro_pesos": 8510,
+      "ahorro_pesos": 8543,
       "disponible": true,
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-31 20:05:34",
-      "ultima_revision": "2027-01-01 01:45:03"
+      "ultima_revision": "2027-01-01 09:49:39"
     },
     {
       "id": 744,
@@ -100,7 +120,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-31 12:34:12",
-      "ultima_revision": "2027-01-01 01:45:27"
+      "ultima_revision": "2027-01-01 09:50:03"
     },
     {
       "id": 2541,
@@ -120,7 +140,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-31 12:34:03",
-      "ultima_revision": "2027-01-01 01:46:03"
+      "ultima_revision": "2027-01-01 09:50:42"
     },
     {
       "id": 1190,
@@ -140,7 +160,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-30 23:18:16",
-      "ultima_revision": "2027-01-01 01:46:30"
+      "ultima_revision": "2027-01-01 09:51:00"
     },
     {
       "id": 5524,
@@ -5981,32 +6001,12 @@
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-30 17:23:27",
       "ultima_revision": "2026-12-30 17:23:27"
-    },
-    {
-      "id": 1855,
-      "tienda": "falabella",
-      "titulo": "Chaqueta 100% Cuero Mujer Americanino",
-      "url": "https://www.falabella.com/falabella-cl/product/883850484/chaqueta-100-cuero-mujer-americanino",
-      "imagen_url": "https://media.falabella.com/falabellaCL/883850485_1/public",
-      "categoria": "Ropa y Vestuario",
-      "precio_internet": 129990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-30 17:23:21",
-      "ultima_revision": "2026-12-30 17:23:20"
     }
   ],
   "estadisticas": {
     "total_productos": 5821,
     "tiendas": 66,
-    "alertas_enviadas": 12045,
+    "alertas_enviadas": 12046,
     "descuento_maximo": 57
   }
 }
