@@ -1,7 +1,47 @@
 {
-  "actualizado_el": "2026-12-31T20:07:45.931174",
+  "actualizado_el": "2027-01-01T01:49:50.843674",
   "total_ofertas": 300,
   "ofertas": [
+    {
+      "id": 350,
+      "tienda": "wei",
+      "titulo": "BROTHER Impresora Multifuncional Láser  Monocromatica (DCP-L2540DW)",
+      "url": "https://www.wei.cl/producto/impresora-multifuncional-laser-monocromatica-dcp-l2540dw-imbro02540",
+      "imagen_url": "",
+      "categoria": "Otros",
+      "precio_internet": 246501,
+      "precio_normal": 267937,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": 267937,
+      "descuento_pct": 8,
+      "ahorro_pesos": 21436,
+      "disponible": true,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2027-01-01 01:47:55",
+      "ultima_revision": "2027-01-01 01:44:32"
+    },
+    {
+      "id": 639,
+      "tienda": "tienda-entel",
+      "titulo": "Apple Iphone 13, 128 GB Blanco Estelar",
+      "url": "https://miportal.entel.cl/personas/producto/prod1720054",
+      "imagen_url": "",
+      "categoria": "Telefonía y Wearables",
+      "precio_internet": 569990,
+      "precio_normal": 887990,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": 887990,
+      "descuento_pct": 36,
+      "ahorro_pesos": 318000,
+      "disponible": false,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2027-01-01 01:47:18",
+      "ultima_revision": "2027-01-01 01:45:10"
+    },
     {
       "id": 3920,
       "tienda": "sodimac",
@@ -20,7 +60,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-31 20:05:44",
-      "ultima_revision": "2026-12-31 20:03:43"
+      "ultima_revision": "2027-01-01 01:45:43"
     },
     {
       "id": 574,
@@ -40,7 +80,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-31 20:05:34",
-      "ultima_revision": "2026-12-31 20:03:06"
+      "ultima_revision": "2027-01-01 01:45:03"
     },
     {
       "id": 744,
@@ -60,7 +100,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-31 12:34:12",
-      "ultima_revision": "2026-12-31 20:03:30"
+      "ultima_revision": "2027-01-01 01:45:27"
     },
     {
       "id": 2541,
@@ -80,7 +120,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-31 12:34:03",
-      "ultima_revision": "2026-12-31 20:04:01"
+      "ultima_revision": "2027-01-01 01:46:03"
     },
     {
       "id": 1190,
@@ -100,7 +140,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-30 23:18:16",
-      "ultima_revision": "2026-12-31 20:04:20"
+      "ultima_revision": "2027-01-01 01:46:30"
     },
     {
       "id": 5524,
@@ -5961,52 +6001,12 @@
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-30 17:23:21",
       "ultima_revision": "2026-12-30 17:23:20"
-    },
-    {
-      "id": 5299,
-      "tienda": "falabella",
-      "titulo": "Chaqueta Bomber Cortaviento Mujer X Paula Fernández",
-      "url": "https://www.falabella.com/falabella-cl/product/884019018/chaqueta-bomber-cortaviento-mujer-x-paula-fernandez",
-      "imagen_url": "https://media.falabella.com/falabellaCL/884019019_01/public",
-      "categoria": "Ropa y Vestuario",
-      "precio_internet": 39990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-30 17:23:16",
-      "ultima_revision": "2026-12-30 17:23:16"
-    },
-    {
-      "id": 5296,
-      "tienda": "falabella",
-      "titulo": "Chaqueta Hombre Mountains Live B-Dry Down Long Jacket Verde Militar Lippi",
-      "url": "https://www.falabella.com/falabella-cl/product/141498322/Chaqueta-Hombre-Mountains-Live-B-Dry-Down-Long-Jacket-Verde-Militar-Lippi",
-      "imagen_url": "https://media.falabella.com/falabellaCL/141498323_01/public",
-      "categoria": "Ropa y Vestuario",
-      "precio_internet": 117990,
-      "precio_normal": 232990,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": 232990,
-      "descuento_pct": 49,
-      "ahorro_pesos": 115000,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-30 17:23:12",
-      "ultima_revision": "2026-12-30 17:23:12"
     }
   ],
   "estadisticas": {
     "total_productos": 5821,
     "tiendas": 66,
-    "alertas_enviadas": 12043,
+    "alertas_enviadas": 12045,
     "descuento_maximo": 57
   }
 }
