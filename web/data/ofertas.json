@@ -1,7 +1,67 @@
 {
-  "actualizado_el": "2027-01-01T23:52:50.232201",
+  "actualizado_el": "2027-01-02T05:20:12.884748",
   "total_ofertas": 300,
   "ofertas": [
+    {
+      "id": 1152,
+      "tienda": "abc",
+      "titulo": "Parrilla Eléctrica Easyways Smokeless Grill Master",
+      "url": "https://www.abc.cl/parrilla-electrica-easyways-smokeless-grill-master/28457103.html",
+      "imagen_url": "",
+      "categoria": "Otros",
+      "precio_internet": 146990,
+      "precio_normal": 146990,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": null,
+      "descuento_pct": 0,
+      "ahorro_pesos": 0,
+      "disponible": true,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2027-01-02 05:18:47",
+      "ultima_revision": "2027-01-02 05:16:52"
+    },
+    {
+      "id": 1167,
+      "tienda": "abc",
+      "titulo": "Robot de Cocina Easyways Kitchen Pro 2 L",
+      "url": "https://www.abc.cl/robot-de-cocina-easyways-kitchen-pro-2-l/28457170.html",
+      "imagen_url": "",
+      "categoria": "Otros",
+      "precio_internet": 459990,
+      "precio_normal": 459990,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": null,
+      "descuento_pct": 0,
+      "ahorro_pesos": 0,
+      "disponible": true,
+      "regla": "Mejor Precio Retail",
+      "tiene_alerta": true,
+      "fecha_alerta": "2027-01-02 05:18:43",
+      "ultima_revision": "2027-01-02 05:16:56"
+    },
+    {
+      "id": 5207,
+      "tienda": "wei",
+      "titulo": "LOGITECH Volante Logitech G923 Trueforce Para Ps4, Pedales Incluidos (941-000148)",
+      "url": "https://www.wei.cl/producto/volante-logitech-g923-trueforce-para-ps4-pedales-incluidos-941-000148-6206556w03",
+      "imagen_url": "",
+      "categoria": "Otros",
+      "precio_internet": 350072,
+      "precio_normal": 380513,
+      "precio_tarjeta": null,
+      "tarjeta_asociada": null,
+      "precio_referencia": 380513,
+      "descuento_pct": 8,
+      "ahorro_pesos": 30441,
+      "disponible": true,
+      "regla": "Descuento Histórico",
+      "tiene_alerta": true,
+      "fecha_alerta": "2027-01-02 05:16:05",
+      "ultima_revision": "2027-01-02 05:16:04"
+    },
     {
       "id": 895,
       "tienda": "ripley",
@@ -20,7 +80,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2027-01-01 23:52:11",
-      "ultima_revision": "2027-01-01 23:48:55"
+      "ultima_revision": "2027-01-02 05:16:22"
     },
     {
       "id": 845,
@@ -40,7 +100,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2027-01-01 23:50:11",
-      "ultima_revision": "2027-01-01 23:48:49"
+      "ultima_revision": "2027-01-02 05:16:12"
     },
     {
       "id": 838,
@@ -60,7 +120,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2027-01-01 18:34:57",
-      "ultima_revision": "2027-01-01 23:48:49"
+      "ultima_revision": "2027-01-02 05:16:12"
     },
     {
       "id": 5475,
@@ -80,7 +140,7 @@
       "regla": "Descuento Histórico",
       "tiene_alerta": true,
       "fecha_alerta": "2027-01-01 09:49:13",
-      "ultima_revision": "2027-01-01 23:47:45"
+      "ultima_revision": "2027-01-02 05:15:14"
     },
     {
       "id": 350,
@@ -100,7 +160,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2027-01-01 01:47:55",
-      "ultima_revision": "2027-01-01 23:47:37"
+      "ultima_revision": "2027-01-02 05:15:06"
     },
     {
       "id": 639,
@@ -120,7 +180,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2027-01-01 01:47:18",
-      "ultima_revision": "2027-01-01 23:48:21"
+      "ultima_revision": "2027-01-02 05:15:44"
     },
     {
       "id": 3920,
@@ -140,7 +200,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-31 20:05:44",
-      "ultima_revision": "2027-01-01 23:48:52"
+      "ultima_revision": "2027-01-02 05:16:18"
     },
     {
       "id": 574,
@@ -149,18 +209,18 @@
       "url": "https://www.wei.cl/producto/teclado-inalambrico-k780-negro-blanco-920-008026-5a3173ee21",
       "imagen_url": "",
       "categoria": "Computación",
-      "precio_internet": 98238,
-      "precio_normal": 106781,
+      "precio_internet": 78125,
+      "precio_normal": 84918,
       "precio_tarjeta": null,
       "tarjeta_asociada": null,
-      "precio_referencia": 106781,
+      "precio_referencia": 84918,
       "descuento_pct": 8,
-      "ahorro_pesos": 8543,
+      "ahorro_pesos": 6793,
       "disponible": true,
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-31 20:05:34",
-      "ultima_revision": "2027-01-01 23:48:12"
+      "ultima_revision": "2027-01-02 05:15:38"
     },
     {
       "id": 744,
@@ -180,7 +240,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-31 12:34:12",
-      "ultima_revision": "2027-01-01 23:48:38"
+      "ultima_revision": "2027-01-02 05:16:00"
     },
     {
       "id": 2541,
@@ -200,7 +260,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-31 12:34:03",
-      "ultima_revision": "2027-01-01 23:49:13"
+      "ultima_revision": "2027-01-02 05:16:38"
     },
     {
       "id": 1190,
@@ -220,7 +280,7 @@
       "regla": "Mejor Precio Retail",
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-30 23:18:16",
-      "ultima_revision": "2027-01-01 23:49:34"
+      "ultima_revision": "2027-01-02 05:16:59"
     },
     {
       "id": 5524,
@@ -5941,72 +6001,12 @@
       "tiene_alerta": true,
       "fecha_alerta": "2026-12-30 17:24:26",
       "ultima_revision": "2026-12-30 17:24:25"
-    },
-    {
-      "id": 2271,
-      "tienda": "falabella",
-      "titulo": "Parka Mujer Kannu",
-      "url": "https://www.falabella.com/falabella-cl/product/157747841/parka-ripstop-resistente-al-agua-mujer-ralco",
-      "imagen_url": "https://media.falabella.com/falabellaCL/157747842_01/public",
-      "categoria": "Ropa y Vestuario",
-      "precio_internet": 35990,
-      "precio_normal": 59990,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": 59990,
-      "descuento_pct": 40,
-      "ahorro_pesos": 24000,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-30 17:24:14",
-      "ultima_revision": "2026-12-30 17:24:14"
-    },
-    {
-      "id": 2029,
-      "tienda": "falabella",
-      "titulo": "Parka Deportiva Mujer Mountain Gear",
-      "url": "https://www.falabella.com/falabella-cl/product/883665382/parka-deportiva-mujer-mountain-gear",
-      "imagen_url": "https://media.falabella.com/falabellaCL/883665383_1/public",
-      "categoria": "Ropa y Vestuario",
-      "precio_internet": 49990,
-      "precio_normal": null,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": null,
-      "descuento_pct": 0,
-      "ahorro_pesos": 0,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-30 17:23:55",
-      "ultima_revision": "2026-12-30 17:23:55"
-    },
-    {
-      "id": 1871,
-      "tienda": "falabella",
-      "titulo": "Parka Deportiva Hombre Fratta",
-      "url": "https://www.falabella.com/falabella-cl/product/883611720/PARKA-DEPORTIVA-PK.M.BAPAD",
-      "imagen_url": "https://media.falabella.com/falabellaCL/883611721_1/public",
-      "categoria": "Ropa y Vestuario",
-      "precio_internet": 14990,
-      "precio_normal": 29990,
-      "precio_tarjeta": null,
-      "tarjeta_asociada": null,
-      "precio_referencia": 29990,
-      "descuento_pct": 50,
-      "ahorro_pesos": 15000,
-      "disponible": true,
-      "regla": "Bajo Precio Máximo",
-      "tiene_alerta": true,
-      "fecha_alerta": "2026-12-30 17:23:48",
-      "ultima_revision": "2026-12-30 17:23:47"
     }
   ],
   "estadisticas": {
-    "total_productos": 5821,
+    "total_productos": 5825,
     "tiendas": 66,
-    "alertas_enviadas": 12049,
+    "alertas_enviadas": 12052,
     "descuento_maximo": 57
   }
 }
